@@ -1,0 +1,10 @@
+[package]
+name = "terminput-uefi"
+version = "0.1.0"
+description = "terminput implementation for UEFI"
+edition = "2024"
+
+
+[dependencies]
+terminput.workspace = true
+uefi.workspace = true

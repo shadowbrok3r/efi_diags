@@ -1,0 +1,10 @@
+[package]
+name = "ratatui-uefi"
+version = "0.1.0"
+description = "UEFI environment backend for the Ratatui Terminal UI library."
+edition = "2024"
+
+
+[dependencies]
+ratatui.workspace = true
+uefi.workspace = true
